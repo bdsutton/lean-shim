@@ -90,3 +90,10 @@ theorem union_of_collection_of_open_is_open
   -- interior to ⋃ C.
   have : Neighborhood x r ⊆ ⋃₀ C                         := by intro y hy; simp only [Set.mem_sUnion]; exact ⟨E₁, hE₁.1, hr.2 hy⟩
   .                                                      exact ⟨r, hr.1, this⟩
+
+-- Assignment: Uncomment (remove "--") and prove the following theorem:
+
+--theorem intersection_of_two_opens_is_open
+--  {S} [MetricSpace S]
+--  {E₁ : Set S} {E₂ : Set S} (hopen1 : IsOpen421 E₁) (hopen2 : IsOpen421 E₂)
+--  : IsOpen421 (E₁ ∩ E₂) := by
